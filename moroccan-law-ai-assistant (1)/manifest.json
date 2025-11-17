@@ -1,0 +1,9 @@
+{
+  "short_name": "Law AI",
+  "name": "Moroccan Law AI Assistant",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#4f46e5",
+  "description": "An AI-powered assistant for Moroccan business law students."
+}

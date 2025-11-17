@@ -1,0 +1,5 @@
+{
+  "name": "Moroccan Law AI Assistant",
+  "description": "An AI-powered assistant for Moroccan business law students. It helps generate cited works, create academic plans, and summarize legal texts using Gemini, tailored for studies in French.",
+  "requestFramePermissions": []
+}
